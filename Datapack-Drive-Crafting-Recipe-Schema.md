@@ -70,7 +70,7 @@ In the shaped example, `D` (the Drive key character) marks where the Drive must 
 ## Important Notes
 
 - The `recipe_id` in this file must match **exactly** the string that was imprinted on the Drive during research. This means the `recipe_id` here should match an entry in some research definition's `recipe_pool`.
-- The **Drive is consumed** when the craft completes. It does not remain in the grid after crafting.
+- The **Drive is not consumed** when the craft completes. It remains in the grid and can be reused for additional crafts.
 - Up to 8 ingredient slots are available in addition to the Drive.
 - Tag ingredients (`{"tag": "..."}`) follow standard NeoForge ingredient syntax.
 

@@ -25,15 +25,7 @@ Fluid buckets are crafted in a standard crafting table using `minecraft:crafting
 
 ## Filling the Research Station Tank
 
-1. Craft the appropriate fluid bucket for the tier of research you want to run (see table above).
-2. Open the Research Station GUI (right-click the block).
-3. Place the filled bucket into the **Bucket In** slot (slot 8).
-4. The fluid drains from the bucket into the tank automatically.
-5. The empty bucket moves to the **Bucket Out** slot (slot 9) take it back.
-
-The tank holds up to **8,000 mB** (8 buckets of the same fluid). Only one fluid type can be in the tank at a time.
-
-The **fluid gauge** in the UI shows the current fluid type and the amount in mB.
+Place the appropriate fluid bucket into the **Bucket In** slot (slot 8) of the Research Station. The fluid fills the tank automatically and the empty bucket ejects to **Bucket Out** (slot 9). The tank holds up to **8,000 mB** (8 buckets) of one fluid type at a time; the fluid gauge shows the current type and amount.
 
 ---
 

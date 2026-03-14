@@ -6,12 +6,7 @@ The Processing Station is a standalone crafting block. It processes items using 
 
 ## Using the Processing Station
 
-1. Place `researchcube:processing_station` in the world.
-2. **Right-click** it to open the processing menu.
-3. Place the required **ingredient(s)** in the input slots.
-4. Take the output from the output slot.
-
-There is no Drive, Cube, or fluid requirement. The Processing Station is independent of the research system.
+Right-click `researchcube:processing_station` to open the processing menu. Place the ingredients in the input slots and take the output. No Drive, Cube, or fluid is required.
 
 ---
 

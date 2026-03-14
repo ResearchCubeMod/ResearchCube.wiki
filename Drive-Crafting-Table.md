@@ -18,7 +18,7 @@ You can inspect a Drive's stored recipes using a **Research Chip** (`researchcub
 2. Place the **imprinted Drive** anywhere in the 3×3 grid.
 3. Place the required **ingredients** in any remaining slots (shapeless by default).
 4. The output item appears in the result slot.
-5. Take the output the **Drive is consumed** in the process.
+5. Take the output. The Drive **remains in the grid** and can be reused for additional crafts.
 
 > The Drive must contain the exact `recipe_id` that the Drive Crafting recipe JSON specifies. A Drive from a different research (or with no matching ID) will produce no output.
 
@@ -50,7 +50,7 @@ For the full recipe JSON schema and examples, see [[Drive Crafting Recipe Schema
 
 ## Capacity and Full Drives
 
-A Drive is "full" when it has reached the `maxRecipes` limit for its tier. A full Drive can still be used in the Drive Crafting Table any imprinted recipe on it can be used, and each craft consumes the Drive. It simply cannot receive any further imprints from the Research Station.
+A Drive is "full" when it has reached the `maxRecipes` limit for its tier. A full Drive can still be used in the Drive Crafting Table; any imprinted recipe on it can be crafted. It simply cannot receive any further imprints from the Research Station.
 
 ---
 
@@ -64,7 +64,7 @@ Drive Crafting Table
   → Place metadata_reclaimed in grid
   → Place 4× iron_ingot + 2× redstone (ingredients per JSON)
   → Output: minecraft:comparator ×1
-  → Drive is consumed
+  → Drive remains in the grid (reusable)
 ```
 
 ---
